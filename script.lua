@@ -2,8 +2,8 @@ local Rayfield = loadstring(game:HttpGet('https://sirius.menu/rayfield'))()
 
 local Window = Rayfield:CreateWindow({
    Name = "Murder Mystery 2",
-   LoadingTitle = "MM2 Target Hub",
-   LoadingSubtitle = "Desenvolvido por Gemini",
+   LoadingTitle = "Carregando script",
+   LoadingSubtitle = "Feito por zxred",
    ConfigurationSaving = {Enabled = false}
  })
 
@@ -220,7 +220,7 @@ AimbotTab:CreateDropdown({
 })
 
 AimbotTab:CreateToggle({
-   Name = "Ativar Círculo FOV",
+   Name = "Ativar FOV",
    CurrentValue = false,
    Callback = function(Value) FovVisible = Value end,
 })
@@ -235,13 +235,13 @@ AimbotTab:CreateSlider({
 
 -- Configurações da Aba ESP
 EspTab:CreateToggle({
-   Name = "Ativar ESP Jogadores (Contorno)",
+   Name = "ESP Jogadores",
    CurrentValue = false,
    Callback = function(Value) EspEnabled = Value end,
 })
 
 EspTab:CreateToggle({
-   Name = "Ativar ESP Arma Dropada",
+   Name = "ESP Arma",
    CurrentValue = false,
    Callback = function(Value) GunEspEnabled = Value end,
 })
